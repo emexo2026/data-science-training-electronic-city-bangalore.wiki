@@ -13,3 +13,8 @@ Why professionals choose us as the **Best Data Science Training in Electronic Ci
 * **Address:** Electronic City Phase 1, Bangalore.
 
 ![Location Map](https://www.emexotechnologies.com/wp-content/uploads/2023/07/Data-Science-Master-Program-850x560.jpg)
+
+### 🗺️ Our Location
+[![Click to view Map](http://googleusercontent.com/maps.google.com/7)](http://googleusercontent.com/maps.google.com/8)
+
+**[Click here to open Google Maps](http://googleusercontent.com/maps.google.com/9)**
